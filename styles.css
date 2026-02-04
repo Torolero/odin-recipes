@@ -1,9 +1,14 @@
 h1 {
     text-align: center;
 }
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     width: 600px;
+}
+
+img {
+    max-width: 100%;
 }
 
 .title {
@@ -16,4 +21,46 @@ body {
     margin: 0 45px;
     padding: 10px;
     background-color: #FFB703;
+}
+
+.lasagna-title {
+    background-color: #f20d00;
+    color: white;
+}
+
+.lasagna-subheading {
+    background-color: #829F82;
+}
+
+
+.button-div {
+    text-align: center;
+}
+
+.home-button {
+    text-align: center;
+    border: black solid 3px;
+    display: inline-block;
+    padding: 8px;
+
+}
+
+.morisqueta-h3 {
+    background-color: #a6773d;
+}
+
+.morisqueta-title {
+    background-color: #f2b76d;
+}
+
+.ramen-title {
+    background-color: #FFAF03;
+}
+
+.ramen-subheading {
+    background-color: #568709;
+}
+
+.ramen-background {
+    background-color: #FFF9EC;
 }
